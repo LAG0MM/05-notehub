@@ -3,12 +3,12 @@ import type { Note } from "../../types/note";
 import { deleteNote } from "../../services/noteService";
 import css from './NoteList.module.css';
 
-interface NoteLisProps {
+interface NoteListProps {
     items: Note[]
 }
 
 
-export default function NoteList({ items }: NoteLisProps) {
+export default function NoteList({ items }: NoteListProps) {
 
     const queryClient = useQueryClient();
 
